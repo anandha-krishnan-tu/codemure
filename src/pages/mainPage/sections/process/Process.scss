@@ -1,0 +1,98 @@
+.process {
+    color: black;
+    padding: 6% 5%;
+
+    .title {
+        display: flex;
+        align-items: center;
+        color: var(--purple);
+        font-weight: 600;
+        gap: 10px;
+
+        font-size: 1vw;
+
+        .circle {
+            height: 15px;
+            aspect-ratio: 1;
+            background-color: var(--purple);
+            border-radius: 50%;
+        }
+    }
+
+    .main-title {
+        font-size: 2.5vw;
+        margin-top: 2%;
+        font-weight: 600;
+    }
+
+    .flow-container {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 5%;
+        position: relative;
+    }
+
+    .sub-title {
+        display: flex;
+        align-items: center;
+        color: #565656;
+        font-weight: 600;
+        gap: 10px;
+        font-size: 1vw;
+        margin-top: 5%;
+
+        .circle {
+            height: 15px;
+            aspect-ratio: 1;
+            background-color: var(--purple);
+            border-radius: 50%;
+        }
+    }
+
+    .tech-container {
+        display: flex;
+        overflow: hidden;
+        /* hide overflow */
+        white-space: nowrap;
+        /* keep items in one line */
+        margin-top: 3%;
+    }
+
+    .tech-track {
+        display: inline-flex;
+        gap: 60px;
+        animation: scroll-left 20s linear infinite;
+        align-items: center;
+    }
+
+    .techItem {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        align-items: center;
+        margin: 0 20px;
+        gap: 20px;
+
+        img{
+            width: 80px;
+        }
+
+        p{
+            font-weight: 600;
+            font-size: 1vw;
+        }
+    }
+
+    @keyframes scroll-left {
+        0% {
+            transform: translateX(0);
+        }
+
+        100% {
+            transform: translateX(-50%);
+            /* move half the width */
+        }
+    }
+
+
+}

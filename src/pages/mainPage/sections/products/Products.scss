@@ -1,0 +1,82 @@
+.products {
+    color: black;
+    padding: 6% 5%;
+    height: 100vh;
+
+    .title {
+        display: flex;
+        align-items: center;
+        color: var(--purple);
+        font-weight: 600;
+        gap: 10px;
+
+        font-size: 1vw;
+
+        .circle {
+            height: 15px;
+            aspect-ratio: 1;
+            background-color: var(--purple);
+            border-radius: 50%;
+        }
+    }
+
+    .products-box {
+        margin-top: 2%;
+        border-radius: 20px;
+        aspect-ratio: 6/3;
+        display: flex;
+        gap: 1%;
+
+        .left {
+            flex: 2;
+            display: flex;
+            flex-direction: column;
+            gap: 2%;
+
+            .top,
+            .center,
+            .bottom {
+                height: 32%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                border-radius: 20px;
+                overflow: hidden;
+                cursor: pointer;
+                background-color: black;
+
+                img {
+                    width: 100%;
+                    height: 100%;
+                    border-radius: 10px;
+                    transition: all ease-in-out 0.2s;
+
+                    &:hover {
+                        scale: (1.04);
+                        opacity: 70%;
+                    }
+                }
+            }
+        }
+
+        .right {
+            flex: 4;
+            border-radius: 20px;
+            overflow: hidden;
+            cursor: pointer;
+            background-color: black;
+
+            img {
+                width: 100%;
+                height: 100%;
+                border-radius: 20px;
+                transition: all ease-in-out 0.2s;
+
+                &:hover {
+                    scale: (1.04);
+                    opacity: 70%;
+                }
+            }
+        }
+    }
+}
