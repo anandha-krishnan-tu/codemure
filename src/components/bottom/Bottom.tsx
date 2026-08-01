@@ -43,7 +43,7 @@ export default function Bottom() {
                             <a href="#home">Home</a>
                         </li>
                         <li>
-                            <a href="#about">About Us</a>
+                            <a href="#about-us">About Us</a>
                         </li>
                         <li>
                             <a href="#products">Products</a>

@@ -9,6 +9,7 @@ import PrivacyPolicy from './pages/privacyPolicy/PrivacyPolicy';
 import TermsOfServices from './pages/termsOfServices/TermsOfServices';
 import Portfolio from './pages/portfolio/Portfolio';
 import CaseStudy from './pages/caseStudy/CaseStudy';
+import Bottom from './components/bottom/Bottom';
 
 function App() {
   return (
@@ -46,6 +47,7 @@ function App() {
           />
         </Routes>
       </BrowserRouter>
+      <Bottom/>
       <Footer/>
     </div>
   )

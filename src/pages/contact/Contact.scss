@@ -1,0 +1,207 @@
+ .contact-us {
+     color: black;
+     padding: 8vh 0;
+
+     .hero-section {
+         height: 75vh;
+         background-image: url('../../assets/contact-bg.png');
+         background-position: center;
+         background-size: cover;
+         background-repeat: no-repeat;
+         padding: 1px 5%;
+
+         .contents {
+             margin-top: 10%;
+
+
+             .title {
+                 display: flex;
+                 align-items: center;
+                 color: var(--purple);
+                 font-weight: 600;
+                 gap: 10px;
+                 font-size: 1vw;
+
+                 .circle {
+                     height: 15px;
+                     aspect-ratio: 1;
+                     background-color: var(--purple);
+                     border-radius: 50%;
+                 }
+             }
+
+             .main-title {
+                 color: white;
+                 font-size: 5vw;
+                 margin-top: 30px;
+
+                 span {
+                     color: var(--purple);
+                 }
+             }
+
+             .sub-title {
+                 color: white;
+                 font-size: 1.8vw;
+                 margin-top: 30px;
+             }
+         }
+     }
+
+     .contact-section {
+         padding: 2% 5%;
+         display: flex;
+
+         .left {
+             flex: 1;
+             display: flex;
+             flex-direction: column;
+
+             .main-title {
+                 font-size: 2.2vw;
+                 font-weight: 600;
+             }
+
+             .sub-title {
+                 font-size: 1.1vw;
+                 color: #565656;
+                 font-weight: 500;
+             }
+
+             label {
+                 margin-top: 3%;
+                 font-size: 1.1vw;
+                 color: #565656;
+                 font-weight: 500;
+             }
+
+             input {
+                 width: 90%;
+                 height: 6vh;
+                 border: solid 1px #7023cd5c;
+                 border-radius: 10px;
+                 margin-top: 1%;
+                 font-size: 1vw;
+                 padding-left: 20px;
+                 outline: none;
+                 box-shadow: 2px 2px 4px #5656562f;
+             }
+
+             textarea {
+                 margin-top: 1%;
+                 width: 90%;
+                 height: 20vh;
+                 border-radius: 10px;
+                 border: solid 1px #7023cd5c;
+                 padding: 20px;
+                 resize: none;
+                 outline: none;
+                 font-family: "Roboto";
+                 font-size: 1vw;
+                 box-shadow: 2px 2px 4px #5656562f;
+             }
+
+             .button-container {
+                 margin-top: 3%;
+                 height: 6vh;
+                 display: flex;
+                 align-items: center;
+                 gap: 30px;
+
+                 button {
+                     height: 100%;
+                     width: 30%;
+                     background-color: var(--purple);
+                     outline: none;
+                     border: none;
+                     color: white;
+                     display: flex;
+                     align-items: center;
+                     justify-content: center;
+                     font-size: 1vw;
+                     gap: 10px;
+                     border-radius: 10px;
+
+                     .icon {
+                         font-size: 2vw;
+                     }
+                 }
+
+                 p {
+                     font-size: 1vw;
+                     color: #565656;
+                 }
+             }
+         }
+
+         .right {
+             border-left: solid 1px #565656;
+             display: flex;
+             flex-direction: column;
+             flex-basis: 50%;
+             padding-left: 2%;
+             gap: 2%;
+
+             .main-title {
+                 font-size: 2.2vw;
+                 font-weight: 600;
+             }
+
+             .sub-title {
+                 font-size: 1.1vw;
+                 color: #565656;
+                 font-weight: 500;
+                 margin-top: -2%;
+             }
+
+             .card{
+                border: solid 1px #5656562f;
+                flex: 1;
+                border-radius: 10px;
+                box-shadow: 4px 4px 4px #5656562f;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                padding: 0 10%;
+                gap: 5%;
+
+                .icon-container{
+                    background-color: #7023cd31;
+                    height: 50%;
+                    aspect-ratio: 1;
+                    border-radius: 20px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+
+                    .icon{
+                        color: var(--purple);
+                        font-size: 2.2vw;
+                    }
+                }
+
+                .text-contents{
+                    display: flex;
+                    flex-direction: column;
+                    gap: 6px;
+                    flex: 1;
+
+                    .title{
+                        font-size: 1.2vw;
+                        font-weight: 600;
+                    }
+
+                    .value,.description{
+                        color: #565656;
+                        font-size: 1vw;
+                    }
+                }
+
+                .right-arrow{
+                    color: var(--purple);
+                    font-size: 2vw;
+                }
+             }
+         }
+     }
+ }
