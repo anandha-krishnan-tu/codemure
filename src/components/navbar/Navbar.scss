@@ -8,6 +8,7 @@
     position: fixed;
     backdrop-filter: blur(5px);
     background-color: #000000;
+    z-index: 1000;
 
     .logo-container{
         width: 16%;

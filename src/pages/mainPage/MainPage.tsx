@@ -5,6 +5,7 @@ import Products from './sections/products/Products';
 import Services from './sections/services/Services';
 // import Portfolio from './sections/portfolio/Portfolio';
 import Process from './sections/process/Process';
+import Bottom from '../../components/bottom/Bottom';
 
 export default function MainPage(){
     return(
@@ -15,6 +16,7 @@ export default function MainPage(){
             <Services/>
             {/* <Portfolio/> */}
             <Process/>
+            <Bottom/>
         </div>
     )
 }

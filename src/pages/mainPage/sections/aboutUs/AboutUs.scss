@@ -290,6 +290,8 @@
                 border: solid 1px #7373733f;
                 padding: 10px;
                 border-radius: 10px;
+                display: flex;
+                flex-direction: column;
 
                 .title {
                     font-size: 1.1vw;

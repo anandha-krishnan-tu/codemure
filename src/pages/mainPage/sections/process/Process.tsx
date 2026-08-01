@@ -1,5 +1,7 @@
+import Button from '../../../../components/buttons/Button';
 import ProcessItem from '../../../../components/process/ProcessItem';
 import './Process.scss';
+import SendIcon from '@mui/icons-material/Send';
 
 const processContents = [
     {
@@ -113,6 +115,27 @@ export default function Process() {
                 </div>
             </div>
 
+            <div className="idea-box">
+                <div className="icon-container">
+                    <SendIcon className='icon' />
+                </div>
+                <div className="text">
+                    <p className="title">
+                        Have an idea?
+                    </p>
+                    <p className="sub-title">
+                        Let's build something amazing together.
+                    </p>
+                </div>
+                <Button
+                    text="Let's Talk"
+                    bgColor='#ffffff'
+                    textColor='var(--purple)'
+                    onClick={() => {
+                        navigation.navigate('/contact')
+                    }}
+                />
+            </div>
         </div>
     )
 }

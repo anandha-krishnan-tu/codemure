@@ -1,0 +1,122 @@
+.bottom{
+    color: black;
+    padding: 2% 5%;
+    display: flex;
+
+    .left{
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+
+        .logo-container{
+            width: 100%;
+
+            img{
+                width: 100%;
+            }
+        }
+
+        .description{
+            color: #565656;
+            font-size: 0.9vw;
+        }
+
+        .icons-container{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            .icon-box{
+                background-color: #7023cd10;
+                border-radius: 50%;
+                width: 15%;
+                aspect-ratio: 1;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+
+                .icon{
+                    font-size: 1.8vw;
+                }
+            }
+        }
+    }
+
+    .center{
+        flex: 3;
+        display: flex;
+        justify-content: space-around;
+
+        p{
+            font-size: 1.2vw;
+            font-weight: 600;
+        }
+
+        ul{
+            list-style: none;
+            margin-top: 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+
+            li{
+                font-size: 1vw;
+                color: #565656;
+                text-decoration: none;
+
+                a{
+                    text-decoration: none;
+                    color: #565656;
+                }
+            }
+        }
+    }
+
+    .right{
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+
+        .title{
+            font-size: 1.2vw;
+            font-weight: 600;
+        }
+
+        .sub-title{
+            font-size: 1vw;
+            color: #565656;
+            margin-top: 30px;
+        }
+
+        .input-container{
+            height: 25%;
+            display: flex;
+            align-items: stretch;
+            justify-content: space-between;
+            margin-top: 30px;
+
+            input{
+                width: 80%;
+                border: solid 1px var(--purple);
+                border-radius: 10px;
+                outline: none;
+                font-size: 1vw;
+                padding-left: 20px;
+                color: #565656;
+            }
+
+            button{
+                width: 18%;
+                background-color: var(--purple);
+                border-radius: 10px;
+                border: none;
+
+                .icon{
+                    color: white;
+                    font-size: 1.5vw;
+                }
+            }
+        }
+    }
+}

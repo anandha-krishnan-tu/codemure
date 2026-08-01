@@ -1,0 +1,35 @@
+.footer-container {
+    color: black;
+    padding: 2% 5%;
+    border-top: solid 1px #565656;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    .left {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+
+        .icon{
+            color: #565656;
+            font-size: 1.2vw;
+        }
+
+        p{
+            color: #565656;
+            font-size: 0.8vw;
+        }
+    }
+
+    .right {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+
+        p{
+            color: #565656;
+            font-size: 0.8vw;
+        }
+    }
+}
